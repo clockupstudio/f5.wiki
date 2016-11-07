@@ -1,4 +1,4 @@
-Source code
+## Source code
 
 Use snake_case for source file name
   
@@ -9,7 +9,7 @@ f5.ts # good
 small_fish.ts # good
 ```
 
-Assets
+## Assets
 
 Use snake_case for spritesheets, tilemaps filename. If filename has number, use 2-digit format.
 
