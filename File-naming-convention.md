@@ -6,7 +6,6 @@
 
 # Source files
 
-- ใช้ snake case เช่นกัน
+- ใช้ snake case เช่นกัน ตัวอย่างเช่น game_object.ts
 - จัด directory ให้ดีทุกครั้งเมื่อมีโอกาส สะสมไว้เยอะๆมาจัดทีเดียวมันจะเหนื่อยมาก
-ตัวอย่างเช่น game_object.ts
 
